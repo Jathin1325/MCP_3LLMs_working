@@ -9,7 +9,7 @@ from mcp.server.fastmcp import FastMCP
 from pypdf import PdfReader
 
 mcp = FastMCP("invoice-tools")
-POPPLER_PATH = r"C:\Users\Jathin\Downloads\Release-25.11.0-0\poppler-25.11.0\Library\bin"
+POPPLER_PATH = r"---"
 
 def normalize_name(text):
     """Standardizes service names for comparison by removing special chars and lowercase."""
@@ -136,4 +136,5 @@ def check_service_prices(services: list) -> str:
 
 
 if __name__ == "__main__":
+
     mcp.run()
