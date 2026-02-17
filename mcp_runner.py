@@ -19,7 +19,7 @@ ID_MODEL = "gemini-2.5-flash-lite"
 EXTRACT_MODEL = "gemini-2.5-flash-lite"
 AUDIT_MODEL = "llama-3.3-70b-versatile"
 
-PDF_PATH = r"C:\Users\Jathin\Downloads\ilovepdf_merged (2)_organized (1).pdf"
+PDF_PATH = r"---"
 server_params = StdioServerParameters(command="python", args=["mcp_server.py"])
 
 async def run_pipeline():
@@ -107,4 +107,5 @@ async def run_pipeline():
             print(llama_resp.choices[0].message.content)
 
 if __name__ == "__main__":
+
     asyncio.run(run_pipeline())
